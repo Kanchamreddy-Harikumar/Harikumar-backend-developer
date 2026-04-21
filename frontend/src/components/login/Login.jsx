@@ -29,7 +29,7 @@ function Login() {
         setError("");
         localStorage.setItem("token", data.token);
         console.log(data.token);
-        navigate('/home')
+        navigate("/home");
       } else {
         setError(data.error || "Login failed");
         setMessage("");
